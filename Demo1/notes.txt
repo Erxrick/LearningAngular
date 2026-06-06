@@ -1,0 +1,1 @@
+This demo was just to show me how typescript compiles down and to make sure my node worked properly.

@@ -1,0 +1,12 @@
+{
+  "name": "demo1",
+  "version": "1.0.0",
+  "description": "first demo practice for FE work in a while",
+  "license": "ISC",
+  "author": "Zachery Anderson",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
